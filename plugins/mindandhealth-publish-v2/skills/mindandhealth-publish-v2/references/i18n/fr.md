@@ -1,4 +1,4 @@
-<!-- i18n idioma=fr fuentes=SKILL.md,modes,modo-iterativo-canvas.md,pie-etico.md fuente-sha256=34e9b5d73382 estado=borrador-ia -->
+<!-- i18n idioma=fr fuentes=SKILL.md,modes,modo-iterativo-canvas.md,pie-etico.md fuente-sha256=1fbe0835d7be estado=borrador-ia -->
 
 # Accompagnement éditorial : textes en français
 
