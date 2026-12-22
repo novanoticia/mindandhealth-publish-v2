@@ -1,5 +1,11 @@
 # Changelog — mindandhealth-publish-v2
 
+## Sin publicar
+
+- **Inglés y francés** con `idioma=en` o `idioma=fr` en la primera línea del mensaje: conversación, avisos del canvas, carriles, derivados y pie ético. Sin la marca, el idioma no cambia. El idioma del canvas se confirma antes de abrirlo, y la marca no traduce uno ya abierto.
+- Las traducciones son `borrador-ia`: ninguna persona las ha revisado ni se han probado en conversación con un modelo. Parten de los textos de `mindandhealth-publish` 1.3.1.
+- Pruebas de coherencia de las traducciones en la integración continua y `SECURITY.md` en el repositorio.
+
 ## 2.0.1 (2026-08-19) — higiene de empaquetado
 
 Sin cambios de contenido ni de comportamiento del skill.
