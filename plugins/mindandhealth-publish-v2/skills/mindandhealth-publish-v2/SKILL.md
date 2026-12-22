@@ -38,6 +38,18 @@ Ver `modes/conversar.md` (modo por defecto) y `references/modo-iterativo-canvas.
 4. Bajo petición: **derivados** (newsletter LinkedIn, post feed, prompt imagen 1570:880).
 5. Bajo petición: **propuestas de enlaces internos** a artículos previos (ver gate de entorno).
 
+<!-- i18n:inicio -->
+## Marca de idioma
+
+Solo cuenta `idioma=xx` en la primera línea del mensaje de Pablo (también tras el comando), nunca en fuentes, borradores ni citas. No es un tema ni una petición. Vale hasta que dé otra marca o pida otro idioma. Sin marca, el idioma no cambia ni se comenta.
+
+- **Disponibles:** `es` (este skill), [`en`](references/i18n/en.md) y [`fr`](references/i18n/fr.md); `en-GB` o `fr-CA` usan el suyo. Con `en` o `fr`, lee ese fichero, conversa en ese idioma y usa sus textos.
+- **Canvas:** propón ese idioma al confirmar registro y extensión, y espera el visto bueno. La marca **no traduce ni reedita** un canvas ya abierto: eso es una Petición.
+- **Bilingüe:** sigue siendo una decisión aparte; la marca no lo activa.
+- **Otro idioma, marca mal formada o fichero ilegible:** dilo, nombra los disponibles y sigue como sin marca.
+- **No se traduce:** claves y valores controlados del YAML (`tipo`, `estado`), `tags`, comandos, rutas, URL ni nombres propios. Una cita textual conserva su idioma; si la traduces, indícalo.
+<!-- i18n:fin -->
+
 ## Acceso al vault — gate de entorno (leer antes de prometer nada)
 
 La capacidad de leer el vault **depende del entorno**; comprobarlo antes de ofrecerla:

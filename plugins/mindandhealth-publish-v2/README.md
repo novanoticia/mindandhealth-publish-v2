@@ -14,6 +14,8 @@ Selecciona la skill `mindandhealth-publish-v2` en Claude. En Claude Code puedes 
 
 Los borradores permanecen en el chat. Los cambios se realizan ante una petición o una sugerencia aprobada. Los derivados, incluidos los prompts de imagen 1570:880, se preparan bajo petición. No se generan imágenes.
 
+Para conversar en inglés o francés, escribe `idioma=en` o `idioma=fr` en la primera línea. Son traducciones automáticas sin revisión humana.
+
 ## Acceso y límites
 
 Si el entorno permite leer una carpeta del vault que el usuario ha conectado o indicado, pueden consultarse artículos para verificar enlaces o patrones editoriales. Sin acceso, el usuario debe aportar los textos. La consulta de URLs y fuentes depende de las herramientas y permisos del entorno. La delegación a subagentes es opcional y depende de que el entorno disponga de ese mecanismo.

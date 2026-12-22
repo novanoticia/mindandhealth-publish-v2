@@ -16,6 +16,7 @@ on:
       - 'plugins/mindandhealth-publish-v2/**/plugin.json'
       - 'scripts/build_dist.py'
       - '.github/workflows/dist.yml'
+      - 'tests/**'
   pull_request:
     paths:
       - 'plugins/mindandhealth-publish-v2/skills/mindandhealth-publish-v2/**'
@@ -23,6 +24,9 @@ on:
       - 'plugins/mindandhealth-publish-v2/**/plugin.json'
       - 'dist/**'
       - 'scripts/build_dist.py'
+      - '.github/workflows/dist.yml'
+      - 'tests/**'
+      - 'README.md'
   workflow_dispatch:          # botón «Run workflow» en la pestaña Actions
 
 permissions:
@@ -62,3 +66,7 @@ jobs:
           git add dist
           git commit -m 'Regenera los paquetes de /dist desde la fuente del skill'
           git push
+
+      # Al final, para que una traducción desfasada no impida regenerar /dist.
+      - name: Comprobar las traducciones
+        run: python3 -m unittest discover -s tests

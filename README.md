@@ -10,7 +10,7 @@ Skill de **acompañamiento editorial conversacional** para [Claude](https://clau
 Este repositorio es, además, un **marketplace de plugins de Claude**: contiene el manifiesto `.claude-plugin/marketplace.json` que permite instalarlo directamente desde los ajustes de Claude y mantenerlo sincronizado con cada cambio publicado aquí.
 
 **En esta página:**
-[En 3 pasos](#en-3-pasos) · [Cómo funciona](#cómo-funciona) · [Qué no hace](#qué-no-hace-por-diseño) · [Instalación](#instalación) · [Uso](#uso) · [Estructura](#estructura) · [Novedades de la v2](#novedades-de-la-v2)
+[En 3 pasos](#en-3-pasos) · [Cómo funciona](#cómo-funciona) · [Qué no hace](#qué-no-hace-por-diseño) · [Instalación](#instalación) · [Uso](#uso) · [Idiomas](#idiomas--languages--langues) · [Estructura](#estructura) · [Novedades de la v2](#novedades-de-la-v2)
 
 ## En 3 pasos
 
@@ -77,6 +77,25 @@ Con cualquiera de estas vías pierdes la sincronización automática del marketp
 
 O en lenguaje natural, que funciona igual con cualquier método de instalación: «pensemos sobre X», «me ronda esta idea», «saca canvas con lo que llevamos», «haz la newsletter del último artículo», «dame el prompt de imagen para este post».
 
+## Idiomas · Languages · Langues
+
+Por defecto nada cambia. Para trabajar en otro idioma, escribe la marca en la primera línea:
+
+| Idioma | Marca | Estado (2026-12-22) |
+|---|---|---|
+| Español | ninguna o `idioma=es` | original |
+| English | `idioma=en` | `borrador-ia` |
+| Français | `idioma=fr` | `borrador-ia` |
+
+- **English:** `/mindandhealth-publish-v2:mindandhealth-publish-v2 idioma=en` followed by your idea. Machine translation, not human-reviewed.
+- **Français :** `/mindandhealth-publish-v2:mindandhealth-publish-v2 idioma=fr` suivi de ton idée. Traduction automatique, non révisée par une personne.
+
+El idioma del canvas se confirma antes de abrirlo. La marca no traduce un canvas ya abierto ni activa la versión bilingüe: eso se pide aparte.
+
+Para añadir un idioma, copia `references/i18n/en.md` del skill, tradúcelo y añade su código al apartado «Marca de idioma» de `SKILL.md`, a esta tabla y a `IDIOMAS` en `tests/test_idiomas.py`. Si cambias `SKILL.md`, los modos, el protocolo del canvas o el pie ético, revisa las traducciones y actualiza su `fuente-sha256`: `python3 -m unittest discover -s tests` indica el valor esperado.
+
+Para comunicar una vulnerabilidad, consulta [SECURITY.md](SECURITY.md).
+
 ## Estructura
 
 ```
@@ -93,7 +112,8 @@ mindandhealth-publish-v2/                 ← repositorio = marketplace de plugi
 │               ├── CHANGELOG.md          ← trazabilidad completa de la v2
 │               ├── modes/                ← conversar · generate · refine · transform · pipeline
 │               ├── references/           ← protocolo de canvas (fuente canónica), voz editorial,
-│               │                            YAML, pie ético, mapa temático, orquestación de modelos
+│               │                            YAML, pie ético, mapa temático, orquestación de modelos,
+│               │                            textos en inglés y francés (i18n/)
 │               └── derivatives/          ← newsletter LinkedIn · post de feed · banner 1570:880
 ├── dist/                                  ← skill suelto para clientes sin plugins
 │   ├── README.md                         ← instrucciones por cliente (Mistral/Perplexity/claude.ai)
@@ -101,9 +121,12 @@ mindandhealth-publish-v2/                 ← repositorio = marketplace de plugi
 │   └── mindandhealth-publish-v2.skill    ← claude.ai
 ├── scripts/
 │   └── build_dist.py                     ← valida el skill y regenera los paquetes de /dist
+├── tests/
+│   └── test_idiomas.py                   ← vigila que las traducciones sigan al skill
 ├── .github/workflows/
 │   └── dist.yml                          ← lo ejecuta solo en cada cambio del skill
 ├── README.md
+├── SECURITY.md
 └── LICENSE
 ```
 
